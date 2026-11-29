@@ -21,7 +21,8 @@
             background-color: #111111;
             color: #d4d4d4;
             font-family: 'Prompt', sans-serif;
-            font-size: 16px;
+            font-size: 18px;
+            font-weight: 500;
             letter-spacing: 0.4px;
             line-height: 1.75;
             min-height: 100vh;
@@ -36,7 +37,7 @@
         }
 
         .header-inner {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 24px 24px 0;
             background-color: #1e1e1e;
@@ -100,7 +101,7 @@
         }
 
         .container {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 36px 64px 80px;
             background-color: #1e1e1e;
@@ -127,7 +128,7 @@
         }
 
         .intro p {
-            margin-bottom: 10px;
+            margin-bottom: 20px;
         }
 
         .accordion-group {
@@ -346,7 +347,7 @@
             color: #9559c8;
             font-size: 18px;
             font-weight: 600;
-            margin-bottom: 10px;
+            margin-bottom: 0px;
             margin-top: 0px;
         }
 
@@ -603,18 +604,36 @@
                 <div class="intro" data-markdown>
                     ## I'm Malena Rivas
 
-                    I am a multidisciplinary Game Developer with over a decade of experience;
-                    from programming, art, animation, writing, and design, to simply just **game development.**
+                    I'm a multidisciplinary game developer with 10+ years across programming, design, writing, and art — I build worlds, from engine architecture to the last of polish.
 
-                    With every year that passes, I continue to hone my skills and experience in this field.
-                    From engine development to world building, I really just love every single step of the way.
+                    For the last 10+ years my path took me through, CreationKit (600+ worldspace cells on Capital Wasteland), a custom Source fork (Classic Offensive), several named and even more unnamed projects, and now a proprietary C# engine on MonoGame/.NET that I built from the ground up for full architectural control.
 
-                    Below is a selection of my notable projects and community experiences.
-                    ***For my full technical background and skill set, please refer to my 'Resume & About' page!***
+                    I currently develop on Linux, self-host my own services, and work daily in containers and Bash — this is the same infrastructure mindset I use to build and test.
 
-                    Thank you for reading about me!
+                    I keep several hundred pages of local design documentation across my projects: lore bibles, excel sheets, system architecture, quest and narrative specs. Documentation isn't mandatory upkeep for me; it's how a project survives its own iteration.
 
                 </div>
+
+                <!-- Copper Crowns TCG
+                <div class="accordion-group">
+                    <button class="accordion" style="background-image:url(images/Xenolith-Header.jpg)" aria-expanded="false">
+                        <span class="accordion-label">Copper Crowns - Physical TCG & C# Game</span>
+                        <span class="accordion-arrow"></span>
+                    </button>
+                    <div class="accordion-content" aria-hidden="true">
+                        <div class="project-body" data-markdown>
+                            Copper Crowns uses my own proprietary C# game engine using .NET and MonoGame. However Copper Crowns uses a server-authoritative multiplayer system instead of a singleplayer system.
+
+                            Copper Crowns is a wealth & class based TCG.
+
+                            ## My Role
+                            - Lead Designer, Developer, & Writer
+                        </div>
+                        <div class="project-images">
+                            <span class="img-wrap" data-tooltip="Xenolith Screenshot 1"><img src="images/Xenolith-1.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Xenolith Screenshot 1"></span>
+                        </div>
+                    </div>
+                </div> -->
 
                 <!-- Xenolith -->
                 <div class="accordion-group">
@@ -624,7 +643,6 @@
                     </button>
                     <div class="accordion-content" aria-hidden="true">
                         <div class="project-body" data-markdown>
-                            ## About
                             Xenolith is currently under development. Made completely in my own C# game engine using .NET and MonoGame. More details will be revealed soon.
 
                             Xenolith is a Story Driven Metroidvania that uses advanced fluid systems, light systems, and environmental storytelling to invoke a sense of dread and isolation.
@@ -650,7 +668,6 @@
                     </button>
                     <div class="accordion-content" aria-hidden="true">
                         <div class="project-body" data-markdown>
-                            ## About
                             Counter-Strike: Classic Offensive was a fan-made overhaul for Counter-Strike: Global Offensive that aimed to recreate the gameplay and atmosphere of the earlier Counter-Strike titles, particularly **Counter-Strike 1.6** and **Counter-Strike: Source** .
                             It brought back classic maps, weapons, and game modes while retaining the updated engine and mechanics of CS.
 
@@ -682,17 +699,16 @@
                     </button>
                     <div class="accordion-content" aria-hidden="true">
                         <div class="project-body" data-markdown>
-                            ## About
                             Fallout 4: Capital Wasteland is a large scale fan-made mod for **Fallout 4** that aimed to recreate the setting of **Fallout 3**, focusing on the Capital Wasteland - the devastated region surrounding Washington, D.C.
 
                             The mod reimagined the familiar world of Fallout 3, allowing players to explore the same locations and encounter similar factions, enemies, and quests, but with the enhanced visuals and mechanics of Fallout 4.
                             It essentially combines the narrative and environment of Fallout 3 with the gameplay improvements and engine of Fallout 4.
 
                             ## My Role
+                            - Built over 600 exterior/interior world space cells
                             - Senior Level Designer & World Event Programmer
-                            - Built over **600 exterior/interior world space cells**
-                            - Contributed to private repositories multiple time a week for over a year and half
-                            - Collaborated closely with the lead designers and world-building teams
+                            - Committed multiple times weekly for 18 months in a shared private repository.
+                            - Collaborated closely with the designers and world-building teams
                             - Ensured consistency between Fallout 3's original layouts and the new engine
                         </div>
                         <div class="project-images">
@@ -712,35 +728,26 @@
                     </button>
                     <div class="accordion-content" aria-hidden="true">
                         <div class="project-body" data-markdown>
-                            ## About
-                            Ark Maintenance is a 14 day narrative experience set in a retro 3D environment with a
-                            psychological looping story.
+                            Ark Maintenance is a 14 day narrative experience set in a retro 3D environment with a psychological looping story.
 
-                            The year is unknown; you awake out of a stasis pod suffering from mild amnesia while you are greeted by one of your crew members.
-                            *You were chosen to be this years maintenance person through "the yearly work lottery".*
+                            *You were chosen to be this years maintenance lead through "the yearly work lottery!"*
 
-                            Upon starting work you are greeted by several other crew members.
+                            Upon starting you are greeted by several other crew members.
                             - Captain, Seraphina Voss
                             - Book Keeper, Meera Khanna
                             - Chef, Niko Moretti
                             - Medical Officer, Pete Blajevic
-                            And a previously chosen worker hiding away unknown to the rest of the crew.
+                            And a previous crew member hiding away unknown to the rest of the crew.
 
                             You are given many choices during the course of the story, including Mutiny, Murder, Lies, Infection, and Sabotage.
 
+                            Code-named "Ark Maintenance". This was a passion project made by me and my co-developer.
 
+                            After running multiple external playtests and analysing all options, we eventually shelved the project. Major reworks were required for some of these fundamental gameplay loops to work, and sadly not enough players were satisfied with the foundation we had built.
 
-
-                            This is that lore rich shelved 3D project that I mentioned, code-named "Ark Maintenance". This was a passion project made by me and my significant other who is also in IT!
-                            Eventually we decided to put this project on hold so she could focus on work and her schooling.
-
-                            Truthfully after releasing the demo, and playtesting with friends and family we both achieved what we wanted with Ark Maintenance and didn't seek further interations!
-
-                            ## My Role
-                            - Lead Programmer & Writer
-
-                            # Her Role
-                            - Lead Artist & Writer
+                            ## Roles
+                            - Lead Programmer & Writer: Malena Rivas
+                            - Co-Developer: Tabitha Suggs
                         </div>
                         <div class="project-images">
                             <span class="img-wrap" data-tooltip="Ark Maintenance Screenshot 1"><img src="images/Ark-1.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Ark Maintenance Screenshot 1"></span>
@@ -758,27 +765,32 @@
                     </button>
                     <div class="accordion-content" aria-hidden="true">
                         <div class="project-body" data-markdown>
-                            ## About
-                            Steelhead was a CS:GO map that was sadly never published but went through tons of interations and playtests.
-                            I was the sole developer, artist, and designer for this competitive map.
-                            Steelhead was scheduled to release in early 2024 but with the CS2 release in late 2023 it replaced the previous engine, thus killing the ongoing project Steelhead.
-
-                            Me and a friend participated and attempted a Game Jam half way into 2024, our scope ended up being too big and we missed the submission deadline.
+                            Me and a friend participated and attempted a Game Jam half way into 2024. We over-scoped for the game jam window.
                             However it was still a cool concept inspired by Link to the Past and also a great learning experience for me! This was also made in Unity!
 
                             ## My Role
                             - Lead Programmer & Artist (Game Jam) [Unity]
-                            - Lead Developer & Designer (Steelhead) [Source 1]
+
                         </div>
-                        <div class="project-images">
-                            <span class="img-wrap" data-tooltip="Game Jam Screenshot 1"><img src="images/Extra-1.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 1"></span>
-                            <span class="img-wrap" data-tooltip="Game Jam Screenshot 2"><img src="images/Extra-2.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 2"></span>
-                            <span class="img-wrap" data-tooltip="Game Jam Screenshot 3"><img src="images/Extra-3.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 3"></span>
-                            <span class="img-wrap" data-tooltip="Game Jam Screenshot 4"><img src="images/Extra-4.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 4"></span>
-                            <span class="img-wrap" data-tooltip="Steelhead Screenshot 1"><img src="images/Extra-5.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 1"></span>
-                            <span class="img-wrap" data-tooltip="Steelhead Screenshot 2"><img src="images/Extra-6.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 2"></span>
-                            <span class="img-wrap" data-tooltip="Steelhead Screenshot 3"><img src="images/Extra-7.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 3"></span>
-                            <span class="img-wrap" data-tooltip="Steelhead Screenshot 4"><img src="images/Extra-8.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 4"></span>
+                            <div class="project-images">
+                                <span class="img-wrap" data-tooltip="Game Jam Screenshot 1"><img src="images/Extra-1.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 1"></span>
+                                <span class="img-wrap" data-tooltip="Game Jam Screenshot 2"><img src="images/Extra-2.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 2"></span>
+                                <span class="img-wrap" data-tooltip="Game Jam Screenshot 3"><img src="images/Extra-3.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 3"></span>
+                                <span class="img-wrap" data-tooltip="Game Jam Screenshot 4"><img src="images/Extra-4.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Game Jam Screenshot 4"></span>
+                            </div>
+                        <div class="project-body" data-markdown>
+
+                            Steelhead reached public playtesting but was cancelled when CS moved to Source 2; all work was archived!
+
+                            ## My Role
+                            - Lead Artist & Designer (Steelhead) [Source 1]
+
+                        </div>
+                            <div class="project-images">
+                                <span class="img-wrap" data-tooltip="Steelhead Screenshot 1"><img src="images/Extra-5.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 1"></span>
+                                <span class="img-wrap" data-tooltip="Steelhead Screenshot 2"><img src="images/Extra-6.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 2"></span>
+                                <span class="img-wrap" data-tooltip="Steelhead Screenshot 3"><img src="images/Extra-7.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 3"></span>
+                                <span class="img-wrap" data-tooltip="Steelhead Screenshot 4"><img src="images/Extra-8.jpg" loading="lazy" onclick="window.open(this.src,'_blank')" alt="Steelhead Screenshot 4"></span>
                         </div>
                     </div>
                 </div>
@@ -787,48 +799,15 @@
             <!-- RESUME & ABOUT -->
             <section id="Resume" class="tabcontent" role="tabpanel">
                 <div class="resume-body" data-markdown>
-                    ## About Me
-                    I am a Game Developer driven by a passion for building complete, immersive worlds.
-                    I started my journey young modding Source Engine titles, which quickly turned into a desire to learn every discipline involved in game creation.
-
-                    I have extensive experience across multiple engines, including 2D or 3D pipelines.
-                    I've contributed to large-scale singleplayer mod content, built competitive multiplayer maps, and developed original games from the ground up. Independently and in collaborative dev teams.
-
-                    **I also have hundreds of pages worth of design documentation over the years, including lore and system architecture for my various amount of contributed projects!**
-
-                    Some of which includes a lore rich shelved 3D project, code-named "Ark Maintenance" and an even more lore and design rich 2D story platformer code-named "Xenolith".
-
-                    I transitioned away from existing engine frameworks (Godot & Unity) to build my own C# engine using .NET and MonoGame, giving me absolute control over the architecture of my current independent 2D project.
-
-
                     ## Technical Experience
 
-                    **Programming:**
-                    C#, C++, GDScript, Python, Git, and Java.
+                    - **Languages:** C#, C++, GDScript, Python, Java, Bash, Powershell.
 
+                    - **Engines:** Proprietary 2D engine built from scratch on MonoGame/.NET; Source Engine (Modified Codebase); Creation Engine/CreationKit; Godot; Unity.
 
-                    **Engine Development:**
-                    Custom C# Engine (MonoGame/.NET), Godot, Unity, Source Engine, and CreationKit.
+                    - **Art & Animation:** 3dsMax, Substance Painter, Blender, Photoshop, Krita, & Aseprite.
 
-
-                    **Design:**
-                    2D/3D Level Design, Gameplay Designs, Worldspace Encounters, Save/Load Systems, Proper Design
-                    Documentation.
-
-
-                    **Narrative Design:**
-                    Lore, Dialogue, Personalities, Gameplay Systems, and Environmental Storytelling.
-
-
-                    **Debugging:**
-                    Profiling, Version Control, Engine and Game Level Optimization.
-
-
-                    **Art & Animation:**
-                    Modeling, Texturing, Rigging, Pixel Art, and 2D/3D Animation. (Blender/3dsMax & Aseprite)
-
-
-
+                    - **Education:** AAS, Desktop Support & Network Administration; Degree plan included CompTIA A+ & Network+ curriculums.
 
                     ## Contact Information
 
